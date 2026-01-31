@@ -1,4 +1,4 @@
-![logo](https://github.com/Ashutosh-PMishra/Ashutosh-PMishra/blob/main/Github%20Banner.png)
+[![MasterHead](https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e)](https://rishavchanda.io)
 
 <h1 align="center">Hi 👋, I'm Gautam Jain</h1>
 <h3 align="center">Full-Stack Developer | MERN & Next.js</h3>
