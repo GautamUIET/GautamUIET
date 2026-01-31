@@ -52,26 +52,3 @@ src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-
 </p>
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=GautamUIET&show_icons=true&locale=en&layout=compact" 
-    alt="GautamUIET" 
-  />
-</p>
-
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=GautamUIET&show_icons=true&locale=en" 
-    alt="GautamUIET" 
-  />
-</p>
-
-<p align="center">
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=GautamUIET" 
-    alt="GautamUIET" 
-  />
-</p>
